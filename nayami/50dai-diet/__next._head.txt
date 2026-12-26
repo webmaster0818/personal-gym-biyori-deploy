@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[18732,["/_next/static/chunks/0-_0_kt3f6nd9.js","/_next/static/chunks/17yfavfrx2~.i.js"],"ViewportBoundary"]
+3:I[18732,["/_next/static/chunks/0-_0_kt3f6nd9.js","/_next/static/chunks/17yfavfrx2~.i.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"50代のダイエット｜30〜40代と比べた基礎代謝と必要エネルギーの差（食事摂取基準2025年版）｜パーソナルジムびより"}],["$","meta","1",{"name":"description","content":"50代になると、必要なエネルギーはどのくらい変わるのか。日本人の食事摂取基準（2025年版）の基礎代謝基準値と推定エネルギー必要量を30〜49歳と50〜64歳で比べ、体重が同じ場合の差を計算しました。50代男性の運動習慣のデータもあわせて紹介します。"}],["$","meta","2",{"name":"robots","content":"noindex, follow"}],["$","link","3",{"rel":"canonical","href":"https://personal-gym-biyori.com/nayami/50dai-diet/"}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"zxGk-L9NTA5d2TKgBpNRB"}

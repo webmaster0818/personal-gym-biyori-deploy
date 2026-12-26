@@ -13,6 +13,12 @@ const PAGES = [
   "/nayami/sango-undo/",
   "/nayami/youtsuu-kintore/",
   "/nayami/katakori-nekoze/",
+  "/nayami/teitaiki/",
+  "/nayami/50dai-diet/",
+  "/nayami/kounenki/",
+  "/nayami/onaka-naizoushibou/",
+  "/nayami/undou-busoku/",
+  "/nayami/koureisha-kintore/",
 ];
 
 // ページのディレクトリ内で配信してよいファイル（静的書き出しの HTML と、画面遷移用の RSC ファイル）
