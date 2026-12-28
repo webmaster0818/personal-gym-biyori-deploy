@@ -21,6 +21,28 @@ const PAGES = [
   "/nayami/koureisha-kintore/",
 ];
 
+// 先に公開する9本（施主許可済み）。INDEXABLE が false の間も、ここに載せたページには X-Robots-Tag: noindex を付けない。
+// ソース側は各 page.tsx の metadata.robots で index にしている（両方そろって解除）
+const INDEXABLE_PAGES = new Set([
+  "/nayami/sango-undo/",
+  "/nayami/youtsuu-kintore/",
+  "/nayami/katakori-nekoze/",
+  "/nayami/teitaiki/",
+  "/nayami/50dai-diet/",
+  "/nayami/kounenki/",
+  "/nayami/onaka-naizoushibou/",
+  "/nayami/undou-busoku/",
+  "/nayami/koureisha-kintore/",
+]);
+
+function isIndexablePage(pathname) {
+  for (const dir of INDEXABLE_PAGES) {
+    if (pathname === dir || pathname === dir.slice(0, -1)) return true;
+    if (pathname.startsWith(dir) && PAGE_FILE.test(pathname.slice(dir.length))) return true;
+  }
+  return false;
+}
+
 // ページのディレクトリ内で配信してよいファイル（静的書き出しの HTML と、画面遷移用の RSC ファイル）
 const PAGE_FILE = /^(index\.html|index\.txt|__next\.[A-Za-z0-9._-]+\.txt)$/;
 
@@ -42,7 +64,7 @@ export async function onRequest(context) {
   if (kind === "plain") return context.next();
   if (kind === "page") {
     const res = await context.next();
-    if (INDEXABLE) return res;
+    if (INDEXABLE || isIndexablePage(pathname)) return res;
     const out = new Response(res.body, res);
     out.headers.set("x-robots-tag", "noindex");
     return out;
